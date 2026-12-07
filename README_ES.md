@@ -2,7 +2,7 @@
 
 **Camile Carrasco Soto | Portafolio de ciberseguridad | Diciembre 2026**
 
-[English](README.md) · [Portafolio PDF](Portafolio_SQL_Ciberseguridad.pdf) · [Consultas SQL](security_investigation.sql)
+[English](README.md) · [Portafolio PDF](portafolios/02-investigacion-sql/Portafolio_SQL_Ciberseguridad.pdf) · [Consultas SQL](portafolios/02-investigacion-sql/security_investigation.sql)
 
 ![SQL](https://img.shields.io/badge/SQL-MariaDB-0D9488) ![Security](https://img.shields.io/badge/Cybersecurity-Log%20Analysis-0D9488)
 

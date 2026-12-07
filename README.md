@@ -14,14 +14,14 @@ Proyectos prácticos del programa **Google Cybersecurity** en Coursera. Cada cas
 
 | Proyecto | Qué muestra | Documentos |
 | --- | --- | --- |
-| **03 · Respuesta a incidentes con NIST CSF** | Análisis de un caso simulado de indisponibilidad de red y propuesta de protección, detección, respuesta y recuperación. | [Leer caso](Portafolio_03_Respuesta_Incidentes_NIST_CSF.md) · [PDF](Portafolio_03_Respuesta_Incidentes_NIST_CSF.pdf) |
-| **02 · Investigación de seguridad con SQL** | Análisis de autenticaciones fallidas e identificación de valores inconsistentes en el inventario de dispositivos. | [Leer caso](Portafolio_02_SQL_Caso_Breve.md) · [PDF](Portafolio_02_SQL_Caso_Breve_Edicion.pdf) |
-| **01 · Declaración profesional** | Perfil, fortalezas y enfoque ético en seguridad de la información y desarrollo de software. | [Leer perfil](Portafolio_01_Declaracion_Profesional.md) · [PDF](Portafolio_01_Declaracion_Profesional.pdf) |
+| **03 · Respuesta a incidentes con NIST CSF** | Análisis de un caso simulado de indisponibilidad de red y propuesta de protección, detección, respuesta y recuperación. | [Leer caso](portafolios/03-respuesta-incidentes/Portafolio_03_Respuesta_Incidentes_NIST_CSF.md) · [PDF](portafolios/03-respuesta-incidentes/Portafolio_03_Respuesta_Incidentes_NIST_CSF.pdf) |
+| **02 · Investigación de seguridad con SQL** | Análisis de autenticaciones fallidas e identificación de valores inconsistentes en el inventario de dispositivos. | [Leer caso](portafolios/02-investigacion-sql/Portafolio_02_SQL_Caso_Breve.md) · [PDF](portafolios/02-investigacion-sql/Portafolio_02_SQL_Caso_Breve_Edicion.pdf) |
+| **01 · Declaración profesional** | Perfil, fortalezas y enfoque ético en seguridad de la información y desarrollo de software. | [Leer perfil](portafolios/01-declaracion/Portafolio_01_Declaracion_Profesional.md) · [PDF](portafolios/01-declaracion/Portafolio_01_Declaracion_Profesional.pdf) |
 
 ## Evidencia técnica
 
-- **Linux** · [Gestión de permisos de archivos y directorios](4A_Linux_File_Permissions.md).
-- **SQL** · [Consultas comentadas](4B_SQL_Security_Queries.md) · [Script SQL](security_investigation.sql) · [Informe completo con capturas](Portafolio_SQL_Ciberseguridad.pdf).
+- **Linux** · [Gestión de permisos de archivos y directorios](laboratorios/linux/4A_Linux_File_Permissions.md).
+- **SQL** · [Consultas comentadas](portafolios/02-investigacion-sql/4B_SQL_Security_Queries.md) · [Script SQL](portafolios/02-investigacion-sql/security_investigation.sql) · [Informe completo con capturas](portafolios/02-investigacion-sql/Portafolio_SQL_Ciberseguridad.pdf).
 
 Los casos técnicos corresponden a ejercicios de formación con escenarios o datos ficticios.
 
@@ -31,7 +31,7 @@ Los casos técnicos corresponden a ejercicios de formación con escenarios o dat
 
 **Camile Carrasco Soto | Cybersecurity Portfolio | December 2026**
 
-[Español](README_ES.md) · [PDF report](Portafolio_SQL_Ciberseguridad.pdf) · [SQL queries](security_investigation.sql)
+[Español](README_ES.md) · [PDF report](portafolios/02-investigacion-sql/Portafolio_SQL_Ciberseguridad.pdf) · [SQL queries](portafolios/02-investigacion-sql/security_investigation.sql)
 
 ![SQL](https://img.shields.io/badge/SQL-MariaDB-0D9488) ![Security](https://img.shields.io/badge/Cybersecurity-Log%20Analysis-0D9488)
 

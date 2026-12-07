@@ -4,7 +4,7 @@
 
 ![Portafolio 02](https://img.shields.io/badge/Portafolio%2002-SQL-B9E6D4)
 
-[Versión PDF](Portafolio_02_SQL_Caso_Breve.pdf) · [Informe con evidencias](Portafolio_SQL_Ciberseguridad.pdf)
+[Versión PDF](Portafolio_02_SQL_Caso_Breve_Edicion.pdf) · [Informe con evidencias](Portafolio_SQL_Ciberseguridad.pdf)
 
 ## Índice
 
