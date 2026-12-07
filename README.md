@@ -112,7 +112,7 @@ Status: Completed
 
 Status: Completed
 
-[View verified certificate](https://coursera.org/share/ea490ab998c0dad6b74623b351546819)
+[View verified certificate](https://coursera.org/share/7a33ac1b1fe3b25f7e1be7ca6a3d2740)
 
 ---
 
@@ -122,7 +122,7 @@ Status: Completed
 
 Status: Completed
 
-[View verified certificate](https://coursera.org/share/7d090efaaa8ec069a4dc1345c6f74bef)
+[View verified certificate](https://coursera.org/share/86d4c998ff9bdee5e2fb95c218b748f5)
 
 ---
 
@@ -132,7 +132,7 @@ Status: Completed
 
 Status: Completed
 
-[View verified certificate](https://coursera.org/share/f3a91c5105345aa3e2647db8e1052009)
+[View verified certificate](https://coursera.org/share/9196759be055027cbd8d88eb5d6a68ac)
 
 ---
 
@@ -142,7 +142,7 @@ Status: Completed
 
 Status: Completed
 
-[View verified certificate](https://coursera.org/share/346c2655fab745b5749683a4ce641597)
+[View verified certificate](https://coursera.org/share/e6a0454a789c1be1c803a1eb52cd6561)
 
 ---
 
