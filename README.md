@@ -102,7 +102,7 @@ Status: In progress
 
 Status: Completed
 
-[View verified certificate](https://coursera.org/share/584f8d0c98e41880c2213cd284639f96)
+[View verified certificate](https://coursera.org/share/cf1aafa914c9a4d51282dc5a9c3dd78f)
 
 ---
 
